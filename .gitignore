@@ -72,6 +72,9 @@ cosinor_results*
 # Simulated sample data shipped with the examples
 !examples/data/sample_enmo.csv
 
+# Zenodo archive metadata
+!.zenodo.json
+
 # Logs
 *.log
 logs/

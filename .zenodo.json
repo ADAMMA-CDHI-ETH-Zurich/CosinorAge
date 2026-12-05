@@ -1,0 +1,41 @@
+{
+  "title": "CosinorAge: Unified Python and Web Platform for Biological Age Estimation from Wearable- and Smartwatch-based Circadian Rest-Activity Rhythms",
+  "upload_type": "software",
+  "description": "<p>CosinorAge is an open-source Python package that estimates biological age from wearable-derived circadian, physical activity, and sleep metrics. It provides a unified, reproducible workflow for data preprocessing, feature computation, and biological age estimation, with a companion web application (CosinorAge Calculator).</p>",
+  "creators": [
+    {
+      "name": "Shim, Jinjoo",
+      "orcid": "0000-0003-0226-7369",
+      "affiliation": "Department of Biostatistics, Harvard University, Cambridge, MA, USA; Centre for Digital Health Interventions, ETH Zurich, Zurich, Switzerland"
+    },
+    {
+      "name": "Hunecke, Jacob",
+      "orcid": "0000-0003-2579-7637",
+      "affiliation": "Centre for Digital Health Interventions, ETH Zurich, Zurich, Switzerland"
+    },
+    {
+      "name": "Fleisch, Elgar",
+      "orcid": "0000-0002-4842-1117",
+      "affiliation": "Centre for Digital Health Interventions, ETH Zurich, Zurich, Switzerland; Centre for Digital Health Interventions, University of St.Gallen, St.Gallen, Switzerland"
+    },
+    {
+      "name": "Barata, Filipe",
+      "orcid": "0000-0002-3905-2380",
+      "affiliation": "Centre for Digital Health Interventions, ETH Zurich, Zurich, Switzerland"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": ["Python", "circadian rhythms", "biological age", "digital health", "wearables"],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/ADAMMA-CDHI-ETH-Zurich/CosinorAge",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1038/s41746-024-01111-x",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    }
+  ]
+}
