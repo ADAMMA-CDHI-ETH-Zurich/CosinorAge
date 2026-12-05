@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "CosinorAge: Unified Python and Web Platform for Biological Age Estimation from Wearable- and Smartwatch-based Circadian Rest-Activity Rhythms"
+type: software
+authors:
+  - family-names: Shim
+    given-names: Jinjoo
+    orcid: "https://orcid.org/0000-0003-0226-7369"
+    affiliation: "Department of Biostatistics, Harvard University; Centre for Digital Health Interventions, ETH Zurich"
+  - family-names: Hunecke
+    given-names: Jacob
+    orcid: "https://orcid.org/0000-0003-2579-7637"
+    affiliation: "Centre for Digital Health Interventions, ETH Zurich"
+  - family-names: Fleisch
+    given-names: Elgar
+    orcid: "https://orcid.org/0000-0002-4842-1117"
+    affiliation: "Centre for Digital Health Interventions, ETH Zurich; Centre for Digital Health Interventions, University of St.Gallen"
+  - family-names: Barata
+    given-names: Filipe
+    orcid: "https://orcid.org/0000-0002-3905-2380"
+    affiliation: "Centre for Digital Health Interventions, ETH Zurich"
+version: 1.0.9
+license: Apache-2.0
+repository-code: "https://github.com/ADAMMA-CDHI-ETH-Zurich/CosinorAge"
+keywords:
+  - Python
+  - circadian rhythms
+  - biological age
+  - digital health
+  - wearables
