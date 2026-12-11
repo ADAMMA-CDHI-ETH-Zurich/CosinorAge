@@ -1,5 +1,5 @@
 ---
-title: "CosinorAge: Unified Python and Web Platform for Biological Age Estimation from Wearable- and Smartwatch-based Circadian Rest--Activity Rhythms"
+title: "CosinorAge: Unified Python and Web Platform for Biological Age Estimation from Wearable- and Smartwatch-based Circadian rest--activity Rhythms"
 tags:
   - Python
   - circadian rhythms
