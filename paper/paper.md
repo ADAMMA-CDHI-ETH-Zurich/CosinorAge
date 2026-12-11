@@ -1,5 +1,5 @@
 ---
-title: "CosinorAge: Unified Python and Web Platform for Biological Age Estimation from Wearable- and Smartwatch-based Circadian rest--activity Rhythms"
+title: "CosinorAge: Unified Python and Web Platform for Biological Age Estimation from Wearable- and Smartwatch-based Circadian Rest-Activity Rhythms"
 tags:
   - Python
   - circadian rhythms
@@ -39,7 +39,7 @@ Every day, millions of people track their steps, sleep, and circadian rest--acti
 
 # Statement of Need
 
-Circadian rest--activity cycles are tightly linked to the key regulatory systems, including metabolic, immune, and endocrine pathways. By measuring the activity through a wrist-worn accelerometer, we can estimate the rest periods, which largely correspond to sleep, and activity periods, which reflect intense physical activity. Both sleep and physical activity are essential to healthy aging. Disruptions in these daily rhythms, such as reduced amplitude, irregular activity timing, low activity levels, or poor sleep regularity, have been consistently linked to increased risk of chronic diseases, mortality, systemic inflammation, and accelerated biological aging [@shim2024circadian; @shim2025wrist]. Given these associations, there is a need for characterization of individualized rhythmicity and exploring timely targeted interventions to optimize healthspan.
+Circadian rhythms regulate key physiological systems, including metabolic, immune, and endocrine pathways, and govern daily rest--activity cycles. By measuring movement with a wrist-worn accelerometer, we can estimate rest periods, which largely correspond to sleep, and activity periods, which reflect the intensity of physical activity. Both sleep and physical activity are essential to healthy aging. Disruptions in these daily rhythms, such as reduced amplitude, irregular activity timing, low activity levels, or poor sleep regularity, have been consistently linked to increased risk of chronic diseases, mortality, systemic inflammation, and accelerated biological aging [@shim2024circadian; @shim2025wrist]. Given these associations, there is a need for continuous monitoring of rest--activity rhythms to characterize individual rhythmicity and to guide timely, targeted interventions that optimize healthspan.
 
 Wearable devices and smartwatches enable a scalable, non-invasive, and cost-efficient method for deriving digital biomarkers of circadian rhythms, physical activity, and sleep at both individual and population levels. However, most analytic tools focus on isolated metrics or rely on proprietary algorithms, limiting transparency, reproducibility, and their linkage to health outcomes such as biological age. To address this gap, we developed `CosinorAge` [@shim2024circadian], a digital biomarker package that estimates biological age and healthspan from circadian rest--activity rhythms using wearable data.
 
